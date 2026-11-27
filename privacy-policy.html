@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Android privacy policy for Miami Outlaw: Open World Crime by ImmersiveBytes.">
+  <meta name="theme-color" content="#071827">
+  <title>Privacy Policy | Miami Outlaw: Open World Crime</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071827'/%3E%3Cpath d='M12 20h28v24H12zM40 28h8l6 8v8H40z' fill='%230391e3'/%3E%3Ccircle cx='22' cy='46' r='6' fill='%23fff'/%3E%3Ccircle cx='46' cy='46' r='6' fill='%23fff'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #080b11;
+      --surface: #111722;
+      --surface-strong: #171f2d;
+      --text: #f8fafc;
+      --muted: #a9b3c3;
+      --line: #293448;
+      --accent: #0391e3;
+      --max-width: 920px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(circle at 85% -10%, rgba(3, 145, 227, 0.18), transparent 34rem),
+        var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.72;
+    }
+
+    a { color: var(--text); }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+    .container {
+      width: min(calc(100% - 2rem), var(--max-width));
+      margin-inline: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(8, 11, 17, 0.88);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 72px;
+      gap: 1rem;
+    }
+
+    .brand { display: inline-flex; align-items: center; }
+
+    .brand-logo {
+      display: block;
+      width: clamp(118px, 16vw, 158px);
+      height: auto;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    nav a[aria-current="page"] { color: var(--text); }
+
+    main { padding: clamp(3rem, 8vw, 6rem) 0; }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 { line-height: 1.2; }
+
+    h1 {
+      max-width: 14ch;
+      margin: 0;
+      font-size: clamp(2.5rem, 7vw, 4.8rem);
+      letter-spacing: -0.052em;
+    }
+
+    .lead {
+      max-width: 68ch;
+      margin: 1.25rem 0 0;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.5rem;
+      margin: 1.35rem 0 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: clamp(2.5rem, 6vw, 4rem) 0;
+    }
+
+    .summary div {
+      padding: 1.2rem;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+
+    .summary strong {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: var(--accent);
+    }
+
+    .summary span { color: var(--muted); }
+
+    article {
+      padding: clamp(1.5rem, 5vw, 3.25rem);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(17, 23, 34, 0.82);
+    }
+
+    article section + section {
+      margin-top: 2.75rem;
+      padding-top: 2.75rem;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      letter-spacing: -0.025em;
+    }
+
+    h3 {
+      margin: 1.6rem 0 0.55rem;
+      font-size: 1.08rem;
+    }
+
+    p { margin: 0.85rem 0 0; }
+
+    article p,
+    article li { color: var(--muted); }
+
+    ul { padding-left: 1.25rem; }
+    li + li { margin-top: 0.55rem; }
+
+    .data-table {
+      width: 100%;
+      margin-top: 1.25rem;
+      border-collapse: collapse;
+      font-size: 0.96rem;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 0.9rem 0.85rem;
+      border: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .data-table th {
+      background: var(--surface-strong);
+      color: var(--text);
+    }
+
+    .data-table td { color: var(--muted); }
+
+    .notice {
+      margin-top: 1.25rem;
+      padding: 1.1rem 1.25rem;
+      border-left: 4px solid var(--accent);
+      background: var(--surface-strong);
+      color: var(--muted);
+    }
+
+    .service-list a { word-break: break-word; }
+
+    footer {
+      padding: 2rem 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 700px) {
+      .header-inner { flex-wrap: wrap; padding-block: 0.75rem; }
+      nav { gap: 0.85rem; }
+      nav a { font-size: 0.88rem; }
+      .summary { grid-template-columns: 1fr; }
+      .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td {
+        display: block;
+      }
+      .data-table thead { display: none; }
+      .data-table tr + tr { margin-top: 0.75rem; }
+      .data-table td { border-top: 0; }
+      .data-table td:first-child {
+        border-top: 1px solid var(--line);
+        color: var(--text);
+        font-weight: 750;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ImmersiveBytes support home">
+        <img class="brand-logo" src="immersivebyte-logo.png" alt="ImmersiveBytes">
+      </a>
+      <nav aria-label="Website navigation">
+        <a href="index.html">Support</a>
+        <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="eyebrow">Miami Outlaw: Open World Crime · Android</p>
+    <h1>Privacy Policy</h1>
+    <p class="lead">This policy explains how ImmersiveBytes (“we,” “us,” or “our”) handles information when you play Miami Outlaw: Open World Crime (the “Game”) on Android.</p>
+    <div class="meta">
+      <span>Effective date: November 27, 2026</span>
+      <span>Contact: <a href="mailto:immersivebyte@gmail.com">immersivebyte@gmail.com</a></span>
+    </div>
+
+    <div class="summary" aria-label="Privacy summary">
+      <div><strong>No account</strong><span>The Game does not ask you to create an account or sign in.</span></div>
+      <div><strong>Saves stay on your device</strong><span>Game progress and in-game photos are stored only on your phone.</span></div>
+      <div><strong>No payment cards</strong><span>Google processes payments; we do not receive full card details.</span></div>
+    </div>
+
+    <article>
+      <section aria-labelledby="collect-title">
+        <h2 id="collect-title">1. Information we collect</h2>
+        <p>Information may be collected by the Game or by service providers integrated into it. Collection can depend on your region, consent choices and which features you use.</p>
+        <table class="data-table">
+          <thead>
+            <tr><th scope="col">Category</th><th scope="col">Examples</th><th scope="col">Why it is used</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Device and identifiers</td>
+              <td>Device model, operating-system and app versions, language, country or region, app-instance or installation identifiers, and advertising identifier when available and permitted.</td>
+              <td>App operation, analytics, advertising, fraud prevention and troubleshooting.</td>
+            </tr>
+            <tr>
+              <td>Approximate location</td>
+              <td>Advertising and network providers may infer a general location from an IP address. The Game does not request precise GPS location.</td>
+              <td>Regional consent, advertising, security and aggregated reporting.</td>
+            </tr>
+            <tr>
+              <td>Gameplay and product interaction</td>
+              <td>Game progress, player level, missions and side jobs completed, sessions, owned cars and properties, in-game money, store activity, rewards and ad interactions.</td>
+              <td>Operate and balance the Game, measure features, understand engagement and improve updates.</td>
+            </tr>
+            <tr>
+              <td>Purchase information</td>
+              <td>Product identifier, price, currency, purchase status and purchase count. Google processes the payment.</td>
+              <td>Deliver purchases, analyze sales, restore eligible purchases, provide support and prevent fraud.</td>
+            </tr>
+            <tr>
+              <td>Advertising data</td>
+              <td>Ads shown, ad clicks or views, reward completion, consent status and information used for ad measurement.</td>
+              <td>Serve ads, measure performance, limit repetition and prevent invalid activity.</td>
+            </tr>
+            <tr>
+              <td>Diagnostics and performance</td>
+              <td>Crash reports, stack traces, device state, errors and related diagnostic information.</td>
+              <td>Find crashes, improve stability and diagnose technical problems.</td>
+            </tr>
+            <tr>
+              <td>Support information</td>
+              <td>Your email address, message, screenshots, device details and other information you choose to send us.</td>
+              <td>Respond to questions, investigate problems and maintain support records.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section aria-labelledby="device-title">
+        <h2 id="device-title">2. Information stored only on your device</h2>
+        <p>Your saved game (progress, money, cars, properties, settings) and any photos you take with the in-game phone camera are stored in the Game’s private storage on your device. They are not uploaded to us, not added to your photo gallery and not shared. They are removed when you uninstall the Game or clear its storage.</p>
+      </section>
+
+      <section aria-labelledby="not-collect-title">
+        <h2 id="not-collect-title">3. Information we do not intentionally collect</h2>
+        <p>We do not intentionally request your name, government identification numbers, contacts, SMS messages, call logs, health information, microphone or camera recordings, precise GPS location or full payment-card details. The Game does not require an account.</p>
+      </section>
+
+      <section aria-labelledby="use-title">
+        <h2 id="use-title">4. How we use information</h2>
+        <ul>
+          <li>Operate, maintain and improve the Game and its features.</li>
+          <li>Analyze gameplay, purchases, crashes, performance and feature effectiveness.</li>
+          <li>Adjust game and advertising settings remotely without an app update.</li>
+          <li>Deliver purchases and provide player support.</li>
+          <li>Serve, personalize and measure advertisements where permitted.</li>
+          <li>Detect fraud, abuse, cheating, security incidents and technical misuse.</li>
+          <li>Comply with legal, store and platform requirements.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="services-title">
+        <h2 id="services-title">5. Third-party services</h2>
+        <p>The Game uses service providers that process information under their own terms and privacy policies:</p>
+        <ul class="service-list">
+          <li><strong>Google Mobile Ads (AdMob) and User Messaging Platform</strong> for advertising, consent choices and ad measurement.</li>
+          <li><strong>Firebase Analytics</strong> for gameplay and product analytics.</li>
+          <li><strong>Firebase Crashlytics</strong> for crash reporting and diagnostics.</li>
+          <li><strong>Firebase Remote Config</strong> for remotely managed game and advertising settings.</li>
+          <li><strong>Google Play and Google Play Billing</strong> (through Unity In-App Purchasing) for Android purchases.</li>
+        </ul>
+        <p>Provider information:</p>
+        <ul class="service-list">
+          <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+          <li><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
+          <li><a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="ads-title">
+        <h2 id="ads-title">6. Advertising and tracking choices</h2>
+        <p>The Game may show personalized or non-personalized ads, including optional rewarded ads you choose to watch for in-game rewards, depending on your region, age, consent choices, device settings and applicable law. Advertising providers may process advertising identifiers, IP-derived approximate location, device information, product interactions, ads viewed, diagnostic information and performance data.</p>
+        <p>Where required, the Game presents Google’s privacy and consent options. You can manage ad privacy and reset or delete the advertising identifier through Android device settings.</p>
+        <div class="notice">Rejecting personalized advertising does not remove every advertisement. The Game may continue to display contextual or non-personalized ads, and providers may process limited information for security, fraud prevention, basic measurement and service operation where permitted.</div>
+      </section>
+
+      <section aria-labelledby="purchases-title">
+        <h2 id="purchases-title">7. In-app purchases</h2>
+        <p>The Game offers optional purchases such as in-game money packs and ad removal. Google processes payments through Google Play. We do not receive or store your full payment-card information. We may receive transaction status, product, price and currency information needed to deliver items, analyze purchases, provide support and prevent fraud.</p>
+      </section>
+
+      <section aria-labelledby="children-title">
+        <h2 id="children-title">8. Children’s privacy</h2>
+        <p>The Game contains mature themes, including crime and violence, and is not directed to children. We do not knowingly collect personal information from children. If you believe a child provided personal information to us, contact us so we can investigate and delete it.</p>
+      </section>
+
+      <section aria-labelledby="sharing-title">
+        <h2 id="sharing-title">9. Sharing and disclosure</h2>
+        <p>We do not sell personal information for money. We may disclose information:</p>
+        <ul>
+          <li>To the service providers described above so they can operate their services.</li>
+          <li>To advertising partners for ad delivery, personalization and measurement where permitted. Some laws may treat this activity as “sharing” or “selling” for cross-context behavioral advertising.</li>
+          <li>When required by law, regulation, legal process or a valid government request.</li>
+          <li>To protect players, our rights, the Game, service providers or the public from harm, fraud or misuse.</li>
+          <li>As part of a merger, acquisition, financing or transfer of the Game or business, subject to applicable law.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="retention-title">
+        <h2 id="retention-title">10. Retention and security</h2>
+        <p>We and our service providers retain information for as long as reasonably needed to provide the Game, analyze performance, prevent fraud, meet legal obligations and resolve disputes. Retention periods vary by provider and data type. Information sent to providers is encrypted in transit.</p>
+        <p>We use reasonable safeguards designed to protect information. No storage or transmission method can guarantee absolute security.</p>
+      </section>
+
+      <section aria-labelledby="choices-title">
+        <h2 id="choices-title">11. Your choices and requests</h2>
+        <p>Depending on your location, you may have rights to access, correct, delete, restrict or object to certain processing. You can also:</p>
+        <ul>
+          <li>Change advertising choices in Android settings and in the in-game privacy options where shown.</li>
+          <li>Manage purchase history through your Google Account.</li>
+          <li>Remove all game data stored on your device by uninstalling the Game or clearing its storage.</li>
+          <li>Contact us about a privacy or deletion request.</li>
+        </ul>
+        <p>Email requests to <a href="mailto:immersivebyte@gmail.com?subject=Miami%20Outlaw%20Privacy%20Request">immersivebyte@gmail.com</a>. Include the Game name, any available device identifier and a clear description of the request. Do not send your Google Account password, full payment-card information or other unnecessary sensitive information. We may need to verify a request before acting on it.</p>
+      </section>
+
+      <section aria-labelledby="international-title">
+        <h2 id="international-title">12. International processing</h2>
+        <p>We and our providers may process information in countries other than where you live. Data-protection laws may differ between countries. Providers use safeguards as required by applicable law for international transfers.</p>
+      </section>
+
+      <section aria-labelledby="changes-title">
+        <h2 id="changes-title">13. Changes to this policy</h2>
+        <p>We may update this Privacy Policy as the Game, services or legal requirements change. The updated page will show a new effective date. For significant changes, we may also provide notice through the Game, its store listing or another appropriate channel.</p>
+      </section>
+
+      <section aria-labelledby="contact-title">
+        <h2 id="contact-title">14. Contact us</h2>
+        <p>For questions, support or privacy requests:</p>
+        <p><strong>ImmersiveBytes</strong><br>
+          Game: Miami Outlaw: Open World Crime (Android)<br>
+          Email: <a href="mailto:immersivebyte@gmail.com">immersivebyte@gmail.com</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 ImmersiveBytes</span>
+      <span>Support: <a href="mailto:immersivebyte@gmail.com">immersivebyte@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
